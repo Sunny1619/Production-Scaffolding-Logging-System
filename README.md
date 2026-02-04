@@ -23,16 +23,6 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### Configure Environment
-
-Copy the `.env.example` file to `.env` and update the values:
-
-```bash
-cp .env.example .env
-```
-
-Or use the existing `.env` file which contains default development settings.
-
 ### Run the Server
 
 ```bash
@@ -47,7 +37,7 @@ curl http://127.0.0.1:8000/health
 
 Expected response: `{"status": "ok"}`
 
-## Docker Setup
+## Run with Docker
 
 ### Build Image
 
@@ -58,11 +48,6 @@ docker build -t django-backend .
 
 ```bash
 docker run -p 8000:8000 --env-file .env django-backend
-```
-### Stop container
-
-```bash
-docker stop django-backend
 ```
 
 ## Project Structure
